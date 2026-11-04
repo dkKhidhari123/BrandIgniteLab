@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Get in Touch – BrandIgniteLab</title>
+  <meta name="description" content="Tell BrandIgniteLab your goal and we will send a fixed quote. Serving U.S. businesses remotely from Nepal.">
+  <meta name="theme-color" content="#264f4e">
+  <link rel="canonical" href="https://www.YOUR-DOMAIN.com/apply.html">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="BrandIgniteLab">
+  <meta property="og:title" content="Get in touch – BrandIgniteLab">
+  <meta property="og:description" content="Tell us your goal and we will send a fixed quote.">
+  <meta property="og:url" content="https://www.YOUR-DOMAIN.com/apply.html">
+  <meta property="og:image" content="https://www.YOUR-DOMAIN.com/images/og-image.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="BrandIgniteLab: Build. Grow. Scale. Digital services for modern businesses.">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Get in touch – BrandIgniteLab">
+  <meta name="twitter:description" content="Tell us your goal and we will send a fixed quote.">
+  <meta name="twitter:image" content="https://www.YOUR-DOMAIN.com/images/og-image.jpg">
+  <meta name="twitter:image:alt" content="BrandIgniteLab: Build. Grow. Scale. Digital services for modern businesses.">
+
+  <link rel="icon" href="favicon-48.png" type="image/png" sizes="48x48">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://formspree.io">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Instrument+Serif:ital@1&family=JetBrains+Mono:wght@500&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add("js")</script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- ===== Header (same on every page) ===== -->
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="logo" href="index.html">
+      <picture><source type="image/webp" srcset="images/logo-96.webp"><img src="images/logo-96.png" alt="" width="40" height="40"></picture>
+      BrandIgniteLab
+    </a>
+    <nav aria-label="Main">
+      <div class="nav-panel" id="site-menu">
+        <ul class="nav-links">
+          <li><a href="services.html">Services</a></li>
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="process.html">Process</a></li>
+          <li><a href="case-studies.html">Case studies</a></li>
+        </ul>
+      </div>
+    </nav>
+    <div class="nav-actions">
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Open menu"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="section page-intro">
+    <div class="wrap apply-grid">
+
+      <!-- Left: what to expect (wording taken from the home and process pages) -->
+      <div class="apply-aside" data-reveal>
+        <span class="label label--ruled">[ Get in touch ]</span>
+        <h1>Ready to build, <span class="serif">grow and scale?</span></h1>
+        <p class="lead">Serving U.S. businesses remotely from Nepal. Tell us your goal and we will send a fixed quote.</p>
+        <ul class="apply-points" aria-label="What happens next">
+          <li><i aria-hidden="true">01</i>Discover &amp; Audit</li>
+          <li><i aria-hidden="true">02</i>Plan &amp; Quote</li>
+          <li><i aria-hidden="true">03</i>Build &amp; Launch</li>
+          <li><i aria-hidden="true">04</i>Measure &amp; Grow</li>
+        </ul>
+        <p class="stack-top muted">You approve the plan before any work starts.</p>
+      </div>
+
+      <!-- Right: the form -->
+      <div class="form-card" data-reveal style="--i:1">
+        <!--
+          FORMSPREE SETUP
+          1. Create a free form at https://formspree.io and copy its ID (e.g. "xyzabcd").
+          2. Replace YOUR_FORM_ID below with that ID.
+          Without JavaScript the form still posts normally to Formspree.
+        -->
+        <form id="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" aria-describedby="form-intro">
+          <p id="form-intro" class="form-intro">Fields marked <span class="req" aria-hidden="true">*</span><span class="sr-only">with an asterisk</span> are required.</p>
+
+          <div class="form-grid">
+            <div class="field">
+              <label for="name">Your name <span class="req" aria-hidden="true">*</span></label>
+              <input id="name" name="name" type="text" autocomplete="name" required aria-describedby="name-error">
+              <p class="error" id="name-error" aria-live="polite"></p>
+            </div>
+
+            <div class="field">
+              <label for="email">Email <span class="req" aria-hidden="true">*</span></label>
+              <input id="email" name="email" type="email" autocomplete="email" inputmode="email" required aria-describedby="email-error">
+              <p class="error" id="email-error" aria-live="polite"></p>
+            </div>
+
+            <div class="field">
+              <label for="business">Business name</label>
+              <input id="business" name="business" type="text" autocomplete="organization">
+            </div>
+
+            <div class="field">
+              <label for="website">Current website <span class="hint">(if you have one)</span></label>
+              <input id="website" name="website" type="text" inputmode="url" autocomplete="url" placeholder="yourbusiness.com">
+            </div>
+
+            <div class="field field--full">
+              <label for="service">Which service are you interested in? <span class="req" aria-hidden="true">*</span></label>
+              <select id="service" name="service" required aria-describedby="service-error">
+                <option value="">Choose one…</option>
+                <option>Web Development</option>
+                <option>Creative &amp; Brand</option>
+                <option>Digital Marketing</option>
+                <option>Growth &amp; Analytics</option>
+                <option>Not sure yet</option>
+              </select>
+              <p class="error" id="service-error" aria-live="polite"></p>
+            </div>
+
+            <div class="field field--full">
+              <label for="message">What is your goal? <span class="req" aria-hidden="true">*</span></label>
+              <span class="hint" id="message-hint">A few sentences about your business and what you want to achieve.</span>
+              <textarea id="message" name="message" required minlength="20" aria-describedby="message-hint message-error"></textarea>
+              <p class="error" id="message-error" aria-live="polite"></p>
+            </div>
+          </div>
+
+          <!-- Spam trap: hidden from people, bots fill it in and Formspree discards the message -->
+          <div class="honeypot" aria-hidden="true">
+            <label for="gotcha">Leave this empty</label>
+            <input id="gotcha" type="text" name="_gotcha" tabindex="-1" autocomplete="off">
+          </div>
+          <input type="hidden" name="_subject" value="New enquiry from the BrandIgniteLab website">
+
+          <div class="form-foot">
+            <button class="btn btn--dark" type="submit"><span class="label-text">Send message</span> <span class="arrow" aria-hidden="true">→</span></button>
+            <small>We only use your details to reply to you.</small>
+          </div>
+
+          <!-- Errors from sending are announced to screen readers -->
+          <div id="form-status" class="form-status" role="alert"></div>
+        </form>
+
+        <!-- Shown by script.js after Formspree confirms the message was received -->
+        <div id="form-success" class="form-success" tabindex="-1" hidden role="status">
+          <div class="check" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+          </div>
+          <h2>Thank you, your message was sent.</h2>
+          <p>We have your details and will reply by email with the next steps.</p>
+          <a class="btn btn--dark" href="index.html">Back to home</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="m0">© 2026 BrandIgniteLab</p>
+    <nav aria-label="Footer">
+      <ul><li><a href="index.html">Home</a></li><li><a href="services.html">Services</a></li><li><a href="process.html">Process</a></li><li><a href="case-studies.html">Case studies</a></li></ul>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
