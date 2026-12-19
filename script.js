@@ -1,5 +1,5 @@
 /* ==========================================================================
-   BrandIgniteLab — shared script
+   Khidhari Solutions — shared script
    Loaded with `defer` on every page. No libraries, ~4 KB.
 
    1. Mobile menu (button, Escape key, click outside)

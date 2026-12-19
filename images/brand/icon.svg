@@ -1,0 +1,11 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Logo/Icon/Dark">
+<rect width="512" height="512" rx="112" fill="#0B1616"/>
+<g id="Symbol">
+<path id="Stem top" d="M120 120H195.556V203.111L120 278.667V120Z" fill="white"/>
+<path id="Rising line" d="M301.333 120H392L120 392V301.333L301.333 120Z" fill="#8FE388"/>
+<path id="Leg" d="M222 312.667L267.333 267.333L392 392H301.333L222 312.667Z" fill="white"/>
+<path id="Stem base" d="M142.667 392L195.556 339.111V392H142.667Z" fill="white"/>
+</g>
+</g>
+</svg>
