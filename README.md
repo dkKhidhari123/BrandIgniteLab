@@ -28,4 +28,4 @@ Then open http://localhost:8000.
 
 ## Before launch
 - Replace `YOUR_FORM_ID` in `apply.html` with your Formspree form ID.
-- Replace `https://www.YOUR-DOMAIN.com` with the real domain in all pages, `robots.txt` and `sitemap.xml`.
+- If you add a custom domain, replace `https://brandignite-lab.vercel.app` in all pages, `robots.txt` and `sitemap.xml`.

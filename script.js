@@ -166,7 +166,7 @@
 
     // Guard against a missing Formspree ID during setup
     if (form.action.indexOf("YOUR_FORM_ID") !== -1) {
-      setStatus("This form isn’t connected yet. Replace YOUR_FORM_ID in apply.html with your Formspree form ID.", true);
+      setStatus("Sorry, this form isn’t accepting messages yet. Your message was not sent. Please check back soon.", true);
       return;
     }
 

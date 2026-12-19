@@ -357,7 +357,7 @@ p { margin: 0 0 1.1em; text-wrap: pretty; }
 .quote cite small { color: #47605d; font-size: .85rem; } /* 6.6:1 on white */
 
 /* Stats ("By the numbers") */
-.stats { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; list-style: none; margin: clamp(40px, 6vw, 56px) 0 0; padding: 0; }
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; list-style: none; margin: clamp(40px, 6vw, 56px) 0 0; padding: 0; }
 .stat {
   background: var(--teal-2);
   background-image: var(--grid);

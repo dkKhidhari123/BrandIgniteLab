@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://www.YOUR-DOMAIN.com/sitemap.xml
+Sitemap: https://brandignite-lab.vercel.app/sitemap.xml
